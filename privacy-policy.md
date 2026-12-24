@@ -5,7 +5,7 @@ permalink: /privacy-policy/
 
 # Orbital — Privacy Policy
 
-_Last updated: 2026-12-17_
+_Last updated: 2026-12-23._
 
 Orbital ("the app") is a virtual reality arcade game for Meta Quest, made by jagudo.
 
@@ -23,6 +23,10 @@ This data is stored only in the app's private storage on your headset. It is nev
 anywhere and is not included in device backups. Uninstalling the app deletes it.
 
 ## Permissions
+**Hand tracking** (optional): if you play without controllers, the headset tells the app where your hands and fingers are.
+The app uses this only at that moment, to play and to draw your hands. It is never stored and never sent to us.
+You can turn hand tracking off in the headset's settings and play with the controllers.
+
 The app does not use the microphone, the headset cameras or your room layout. It needs internet
 access only for the Meta entitlement check and the hall of fame below.
 
